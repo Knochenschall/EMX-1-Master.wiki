@@ -1775,4 +1775,3 @@ TABLE26 : Control Change Assign Map (35 bytes)
 Rev     Date        Description
 1.0     May.08.'03  Initial Release.
 1.1     Sep.09.'03  Fix some mistakes.
-
